@@ -1,0 +1,9 @@
+on:
+  workflow_dispatch:
+
+jobs:
+  run_it:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run something
+        run: echo "This is a thing"
